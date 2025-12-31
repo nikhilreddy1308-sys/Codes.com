@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Reddy — Resume</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f2f2f2;}
+    .container { width: 80%; margin: auto; background: #fff; padding: 25px; margin-top: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.2);}
+    h1 { font-size: 32px; margin-bottom: -10px; }
+    h2 { margin-bottom: -5px; }
+    .light { color: #555; font-size: 15px; }
+    ul { margin-top: 3px; }
+    .sec { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Nikhil Reddy</h1>
+    <p class="light">Email: nikhil.reddy1308@gmail.com | Phone: +91 96651059710</p>
+    <p class="light">LinkedIn: <a href="https://linkedin.com/in/nikhil-reddy1308">linkedin.com/in/nikhil-reddy1308</a></p>
+
+    <div class="sec">
+      <h2>Education</h2>
+      <ul>
+        <li><b>SGSITS, Indore</b> — B.Tech Electrical Engg, CGPA 6.54 (2025)</li>
+        <li>FIITJEE Academy — Class XII, 75.4%</li>
+        <li>Dr. KKR Gowtham School — Class X, 70.2%</li>
+      </ul>
+    </div>
+
+    <div class="sec">
+      <h2>Experience</h2>
+      <ul>
+        <li><b>Appstle Inc.</b> — Merchant Success Engineer (Remote) — Apr 2025 – Jul 2025</li>
+        <li><b>S2P Edutech</b> — MERN Stack Dev — Jan 2022 – Present</li>
+      </ul>
+    </div>
+
+    <div class="sec">
+      <h2>Projects</h2>
+      <ul>
+        <li>Bike Rental Services — Full-stack site for renting bikes hourly</li>
+        <li>Moodle Attendance Plugin — Digital attendance plugin</li>
+      </ul>
+    </div>
+
+    <div class="sec">
+      <h2>Skills</h2>
+      <ul>
+        <li>Programming: C, C++, JavaScript, Python (Basic), SQL</li>
+        <li>Frameworks: React, Node.js, Express.js, MongoDB, Tailwind</li>
+        <li>Tools: Git, GitHub, VS Code, Postman</li>
+      </ul>
+    </div>
+
+    <div class="sec">
+      <h2>Extracurricular</h2>
+      <ul>
+        <li>Head of Finance — Hostel Society</li>
+        <li>General Secretary — Inter-Branch Cultural Event</li
